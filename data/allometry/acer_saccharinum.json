@@ -1,0 +1,28 @@
+{
+  "taxon": "Acer saccharinum",
+  "speciesId": "acer_saccharinum",
+  "level": "genus",
+  "heightFromDbh": {
+    "a": 2.245360226,
+    "b": 0.6513445274,
+    "sigmaLog": 0.276736013,
+    "r2": 0.8196569192,
+    "n": 11879
+  },
+  "crownRadiusFromDbh": {
+    "a": 0.4482766504,
+    "b": 0.5921783221,
+    "sigmaLog": 0.3365593594,
+    "r2": 0.5442718124,
+    "n": 7349
+  },
+  "dbh": {
+    "min": 1,
+    "p10": 3.5,
+    "p50": 16.3,
+    "p90": 37.2,
+    "max": 190
+  },
+  "source": "Tallo — Jucker et al. 2022 (doi:10.1111/gcb.16302)",
+  "license": "CC-BY 4.0"
+}

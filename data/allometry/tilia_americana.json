@@ -1,0 +1,28 @@
+{
+  "taxon": "Tilia americana",
+  "speciesId": "tilia_americana",
+  "level": "species",
+  "heightFromDbh": {
+    "a": 2.386255968,
+    "b": 0.6327521285,
+    "sigmaLog": 0.2091661056,
+    "r2": 0.8101114002,
+    "n": 269
+  },
+  "crownRadiusFromDbh": {
+    "a": 0.355183602,
+    "b": 0.6230011995,
+    "sigmaLog": 0.2831039256,
+    "r2": 0.6179627549,
+    "n": 241
+  },
+  "dbh": {
+    "min": 1.4,
+    "p10": 10.9,
+    "p50": 27.6,
+    "p90": 50.52,
+    "max": 78.4
+  },
+  "source": "Tallo — Jucker et al. 2022 (doi:10.1111/gcb.16302)",
+  "license": "CC-BY 4.0"
+}
