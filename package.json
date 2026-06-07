@@ -1,0 +1,35 @@
+{
+  "name": "arbor",
+  "version": "0.1.0",
+  "description": "Procedural tree generator anchored in scientific datasets (Space Colonization + Weber & Penn + Tallo allometry, glTF 2.0 multi-LOD export). Étape 1.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "fit-allometry": "tsx scripts/fit-allometry.ts",
+    "example": "tsx examples/generate-acer.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "@gltf-transform/core": "^4.1.1",
+    "@types/node": "^22.10.5",
+    "eslint": "^9.18.0",
+    "prettier": "^3.4.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.20.0",
+    "vitest": "^3.0.0"
+  }
+}

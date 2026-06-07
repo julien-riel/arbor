@@ -1,0 +1,9 @@
+dist/
+node_modules/
+coverage/
+out/
+_raw/
+*.csv
+*.glb
+*.gltf
+data/allometry/*.json
